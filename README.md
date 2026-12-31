@@ -2,6 +2,12 @@
 
 # Awesome Endpoint Protection Platform (EPP) & EDR/XDR Ecosystem
 
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 **Curated List of Enterprise SaaS Endpoint Security Platforms & Open-Source Host Defense Projects**  
 *Focused on Anti-Malware, Next-Gen Antivirus (NGAV), Behavioral Prevention, Ransomware Protection, EDR/XDR & eBPF Runtime Security*  
 **Last updated: January 2027**
@@ -24,7 +30,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +42,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Endpoint Protection Platform (EPP) and EDR market is valued at approximately **$17.7B–$27.0B in 2026** (growing at ~10–11% CAGR), driven by ransomware defense, hybrid-workforce security, and cloud-workload protection. The market is **moderately to heavily concentrated** at the top—led by Microsoft, CrowdStrike, SentinelOne, and Palo Alto Networks—as enterprises increasingly consolidate EPP, EDR, and XDR onto unified platforms, while a fragmented long tail of specialized and open-source tools serves niche compliance and self-hosted needs.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +63,7 @@ The global Endpoint Protection Platform (EPP) and EDR market is valued at approx
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   Foundational open-source operating system instrumentation framework exposing endpoint processes, kernel modules, and network sockets as SQL tables for security monitoring.
@@ -109,7 +115,7 @@ The global Endpoint Protection Platform (EPP) and EDR market is valued at approx
 
 
 
-### Additional Strong Open-Source Options
+### 🧩 Additional Strong Open-Source Options
 
 
 
@@ -129,7 +135,7 @@ The global Endpoint Protection Platform (EPP) and EDR market is valued at approx
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -147,10 +153,17 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
-
-
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-
 - Open-source security tools (such as ClamAV, Wazuh, and Osquery) provide powerful detection, auditing, and active response capabilities, but achieving parity with commercial next-gen EPP/ransomware rollback requires tuning rules, kernel hardening (SELinux/AppArmor), and continuous threat-intelligence feeds.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Endpoint-Protection-Platform-EPP&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Endpoint-Protection-Platform-EPP&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated Endpoint Protection Platform (EPP) & EDR/XDR resource! If you found it useful, please **star ⭐, fork 🍴, and share** this repository with your security and engineering teams.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007)
