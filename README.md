@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Elastic Endpoint Security](https://elastic.co)**  
-
-  Unified prevention, detection, and response capability within Elastic Security providing anti-malware, ransomware protection, memory threat prevention, and SIEM integration.
-
-
-
-- **[CrowdStrike Falcon](https://crowdstrike.com)**  
-
-  Cloud-native endpoint protection platform leveraging AI-powered behavioral analytics, threat intelligence, and a lightweight single agent to stop modern breaches.
-
-
-
-- **[SentinelOne Singularity](https://sentinelone.com)**  
-
-  Autonomous endpoint protection and EDR platform offering real-time AI prevention, active threat containment, and automated one-click ransomware rollback.
-
-
-
-- **[Microsoft Defender for Endpoint](https://microsoft.com)**  
-
-  Enterprise cloud-native EPP and XDR solution providing attack surface reduction, next-generation antivirus, automated investigation, and deep Windows/macOS/Linux integration.
-
-
-
-- **[Sophos Intercept X](https://sophos.com)**  
-
-  Deep-learning endpoint protection platform featuring anti-ransomware CryptoGuard technology, exploit prevention, and synchronized network firewall response.
-
-
-
-- **[Trend Micro Vision One (Endpoint Security)](https://trendmicro.com)**  
-
-  Cloud-native cybersecurity platform combining multi-layered anti-malware, behavioral monitoring, virtual patching, and XDR telemetry across hybrid endpoints.
-
-
-
-- **[ESET PROTECT](https://eset.com)**  
-
-  Multi-layered endpoint protection platform combining machine learning, cloud reputation scanning, ransomware shield, and low-footprint endpoint agents.
-
-
-
-- **[Malwarebytes Nebula (ThreatDown)](https://threatdown.com)**  
-
-  Cloud-hosted endpoint protection and remediation platform engineered for zero-day exploit blocking, ransomware rollback, and automated threat removal.
-
-
-
-- **[Bitdefender GravityZone](https://bitdefender.com)**  
-
-  Unified cloud security platform delivering tunable machine learning, process inspection, sandbox analyzer, and risk analytics for enterprise endpoints.
-
-
-
-- **[VMware Carbon Black (Broadcom)](https://broadcom.com)**  
-
-  Cloud-native endpoint protection platform unifying next-generation antivirus (NGAV), behavioral EDR, and real-time workload auditing.
+| Platform | Description | Starting Price | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Defender for Endpoint](https://microsoft.com)** | Enterprise cloud-native EPP and XDR solution providing attack surface reduction, next-generation antivirus, automated investigation, and deep Windows/macOS/Linux integration. | `$3.00/user/mo` (Defender for Business / Plan 1) | 30-day free trial (up to 5 devices/user, full enterprise features) | `$245B+ rev` (Microsoft) |
+| **[VMware Carbon Black (Broadcom)](https://broadcom.com)** | Cloud-native endpoint protection platform unifying next-generation antivirus (NGAV), behavioral EDR, and real-time workload auditing. | `~$50/endpoint/yr` (est. baseline NGAV) | Sales-assisted PoC / custom evaluation (no self-serve free tier) | `$51B+ rev` (Broadcom) |
+| **[CrowdStrike Falcon](https://crowdstrike.com)** | Cloud-native endpoint protection platform leveraging AI-powered behavioral analytics, threat intelligence, and a lightweight single agent to stop modern breaches. | `$7.99/device/mo` (Falcon Go, billed annually) | 15-day free trial (full NGAV & device control, no CC required) | `$3.9B+ ARR` |
+| **[Trend Micro Vision One (Endpoint Security)](https://trendmicro.com)** | Cloud-native cybersecurity platform combining multi-layered anti-malware, behavioral monitoring, virtual patching, and XDR telemetry across hybrid endpoints. | `$24/endpoint/yr` (Core Endpoint Security) | 30-day free trial (full Vision One XDR & endpoint features) | `$1.8B+ rev` |
+| **[Elastic Endpoint Security](https://elastic.co)** | Unified prevention, detection, and response capability within Elastic Security providing anti-malware, ransomware protection, memory threat prevention, and SIEM integration. | `$4.92/endpoint/mo` (Elastic Cloud Hosted) | 14-day cloud free trial + Free Basic tier (self-managed) | `$1.4B+ rev` |
+| **[Sophos Intercept X](https://sophos.com)** | Deep-learning endpoint protection platform featuring anti-ransomware CryptoGuard technology, exploit prevention, and synchronized network firewall response. | `$30/endpoint/yr` (Intercept X Advanced) | 30-day free trial (full Sophos Central & Intercept X features) | `$1.0B+ rev` |
+| **[SentinelOne Singularity](https://sentinelone.com)** | Autonomous endpoint protection and EDR platform offering real-time AI prevention, active threat containment, and automated one-click ransomware rollback. | `$69.99/endpoint/yr` (Singularity Core) | Partner-led PoC / guided evaluation (no self-serve free tier) | `$820M+ ARR` |
+| **[ESET PROTECT](https://eset.com)** | Multi-layered endpoint protection platform combining machine learning, cloud reputation scanning, ransomware shield, and low-footprint endpoint agents. | `$35/endpoint/yr` (PROTECT Entry) | 30-day free trial (full PROTECT Advanced via ESET Hub) | `$650M+ rev` |
+| **[Bitdefender GravityZone](https://bitdefender.com)** | Unified cloud security platform delivering tunable machine learning, process inspection, sandbox analyzer, and risk analytics for enterprise endpoints. | `$38/device/yr` (Business Security) | 30-day free trial (Business Security & Premium packages) | `$400M+ rev` |
+| **[Malwarebytes Nebula (ThreatDown)](https://threatdown.com)** | Cloud-hosted endpoint protection and remediation platform engineered for zero-day exploit blocking, ransomware rollback, and automated threat removal. | `$69/endpoint/yr` (ThreatDown Core, 5-endpoint min) | 14-day free trial (ThreatDown business / Premium evaluation) | `$250M+ rev` |
 
 
 
