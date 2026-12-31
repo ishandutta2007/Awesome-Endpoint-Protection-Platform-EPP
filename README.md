@@ -1,13 +1,9 @@
-# Awesome-Endpoint-Protection-Platform-EPP
+![Awesome Endpoint Protection Platform (EPP) — Curated SaaS & Open-Source EDR/XDR Stack](assets/banner.svg)
 
-## Top Endpoint Protection Platform (EPP) Ecosystem
+# Awesome Endpoint Protection Platform (EPP) & EDR/XDR Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Anti-Malware, Behavioral Prevention, Ransomware Protection, EDR/XDR & Host Defense*  
-
+**Curated List of Enterprise SaaS Endpoint Security Platforms & Open-Source Host Defense Projects**  
+*Focused on Anti-Malware, Next-Gen Antivirus (NGAV), Behavioral Prevention, Ransomware Protection, EDR/XDR & eBPF Runtime Security*  
 **Last updated: January 2027**
 
 
