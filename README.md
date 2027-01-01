@@ -65,52 +65,52 @@ The global Endpoint Protection Platform (EPP) and EDR market is valued at approx
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[Osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   Foundational open-source operating system instrumentation framework exposing endpoint processes, kernel modules, and network sockets as SQL tables for security monitoring.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Comprehensive open-source XDR and SIEM platform offering endpoint malware detection, File Integrity Monitoring (FIM), vulnerability assessment, and active response.
 
-- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub_Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Modern open-source, collaborative intrusion prevention system (IPS) analyzing host logs to block malicious behavior and share real-time community threat intelligence.
 
-- **[YARA](https://github.com/VirusTotal/yara)** [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers)  
+- **[YARA](https://github.com/VirusTotal/yara)** [![GitHub_Stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers)  
   Essential open-source pattern-matching tool for malware researchers and endpoint scanners to identify and classify malware families using binary and textual signatures.
 
-- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF-graduated open-source runtime security engine using Linux eBPF and kernel probes to detect anomalous process executions and privilege escalations in real time.
 
-- **[ClamAV](https://github.com/Cisco-Talos/clamav)** [![GitHub stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
+- **[ClamAV](https://github.com/Cisco-Talos/clamav)** [![GitHub_Stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
   Industry-standard open-source antivirus engine maintained by Cisco Talos for detecting trojans, viruses, malware, and malicious payloads across Linux, Windows, and macOS.
 
-- **[Fleet (FleetDM)](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+- **[Fleet (FleetDM)](https://github.com/fleetdm/fleet)** [![GitHub_Stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
   Open-source osquery orchestration and device management platform enabling real-time endpoint posture checks, CVE tracking, and automated policy enforcement.
 
-- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
+- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
   Open-source eBPF-based security observability and runtime enforcement tool capable of blocking malicious syscalls, file access, and network sockets synchronously in the kernel.
 
-- **[GRR Rapid Response](https://github.com/google/grr)** [![GitHub stars](https://img.shields.io/github/stars/google/grr?style=social&color=white)](https://github.com/google/grr/stargazers)  
+- **[GRR Rapid Response](https://github.com/google/grr)** [![GitHub_Stars](https://img.shields.io/github/stars/google/grr?style=social&color=white)](https://github.com/google/grr/stargazers)  
   Open-source incident response framework focused on remote live forensics, memory analysis, and artifact collection across enterprise endpoint fleets.
 
-- **[OSSEC](https://github.com/ossec/ossec-hids)** [![GitHub stars](https://img.shields.io/github/stars/ossec/ossec-hids?style=social&color=white)](https://github.com/ossec/ossec-hids/stargazers)  
+- **[OSSEC](https://github.com/ossec/ossec-hids)** [![GitHub_Stars](https://img.shields.io/github/stars/ossec/ossec-hids?style=social&color=white)](https://github.com/ossec/ossec-hids/stargazers)  
   Scalable, multi-platform open-source Host-based Intrusion Detection System (HIDS) performing log analysis, rootkit detection, and automated active blocking.
 
-- **[Tracee (Aqua Security)](https://github.com/aquasecurity/tracee)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers)  
+- **[Tracee (Aqua Security)](https://github.com/aquasecurity/tracee)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers)  
   Open-source Linux runtime security and forensics tool powered by eBPF to trace system events and detect behavioral attack patterns on hosts and containers.
 
-- **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+- **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub_Stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
   Advanced open-source endpoint visibility, live threat hunting, and digital forensics/incident response (DFIR) platform for investigating compromised hosts at scale.
 
-- **[OpenEDR (Comodo / Xcitium)](https://github.com/ComodoSecurity/openedr)** [![GitHub stars](https://img.shields.io/github/stars/ComodoSecurity/openedr?style=social&color=white)](https://github.com/ComodoSecurity/openedr/stargazers)  
+- **[OpenEDR (Comodo / Xcitium)](https://github.com/ComodoSecurity/openedr)** [![GitHub_Stars](https://img.shields.io/github/stars/ComodoSecurity/openedr?style=social&color=white)](https://github.com/ComodoSecurity/openedr/stargazers)  
   Open-source endpoint detection and response agent capturing granular telemetry events across Windows endpoints for behavioral analysis and threat hunting.
 
-- **[Sysmon for Linux](https://github.com/Sysinternals/SysmonForLinux)** [![GitHub stars](https://img.shields.io/github/stars/Sysinternals/SysmonForLinux?style=social&color=white)](https://github.com/Sysinternals/SysmonForLinux/stargazers)  
+- **[Sysmon for Linux](https://github.com/Sysinternals/SysmonForLinux)** [![GitHub_Stars](https://img.shields.io/github/stars/Sysinternals/SysmonForLinux?style=social&color=white)](https://github.com/Sysinternals/SysmonForLinux/stargazers)  
   Open-source Linux port of Microsoft Sysinternals System Monitor leveraging eBPF to log process creations, network connections, and file changes for SIEM/EDR ingestion.
 
-- **[Santa (North Pole Security)](https://github.com/northpolesec/santa)** [![GitHub stars](https://img.shields.io/github/stars/northpolesec/santa?style=social&color=white)](https://github.com/northpolesec/santa/stargazers)  
+- **[Santa (North Pole Security)](https://github.com/northpolesec/santa)** [![GitHub_Stars](https://img.shields.io/github/stars/northpolesec/santa?style=social&color=white)](https://github.com/northpolesec/santa/stargazers)  
   Open-source binary authorization and execution control system for macOS monitoring and blocking unauthorized executables via cryptographic hash and certificate rules.
 
-- **[AIDE (Advanced Intrusion Detection Environment)](https://github.com/aide/aide)** [![GitHub stars](https://img.shields.io/github/stars/aide/aide?style=social&color=white)](https://github.com/aide/aide/stargazers)  
+- **[AIDE (Advanced Intrusion Detection Environment)](https://github.com/aide/aide)** [![GitHub_Stars](https://img.shields.io/github/stars/aide/aide?style=social&color=white)](https://github.com/aide/aide/stargazers)  
   Lightweight open-source file and directory integrity checker that builds cryptographic baselines to detect unauthorized system modifications and rootkits.
 
 
